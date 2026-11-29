@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Three Bodies, One Girl</title>
+<title>Katie and her Three Bodies</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f0ea;--ink:#232120;--mut:#6e5d54;--acc:#5e2c30;--ln:rgba(35,33,32,.18);--card:rgba(255,252,248,.72);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -191,7 +191,7 @@ const COM=[['maya','You’re so pretty!'],['jules','Love this picture.'],['nora'
 
 /* scenes */
 const SC=[
-{ch:0,title:'Three Bodies,<br>One Girl',stage:intro,next:'Enter My Day',lines:[
+{ch:0,title:'Katie and her <br>Three Bodies',stage:intro,next:'Enter My Day',lines:[
 '<span class="epi">When did I stop living in my body and start looking at it as if it belonged to someone else?</span>',
 'My name is Katie.',
 'What do people mean when they ask what I’m thinking? Do they just want to break the awkward silence between us, or do they actually want to know what’s going on?',
@@ -212,7 +212,7 @@ lines:['I’m finally home.','The concert was fun. I think we took a lot of good
 {ch:3,stage:ch3,init:ch3i,next:'Turn off my phone',
 hook(i){const ph=$('#ph');if(i==3)COM.forEach((c,j)=>tm.push(setTimeout(()=>$('#feed').insertAdjacentHTML('beforeend',`<p><b>${c[0]}</b> ${c[1]}</p>`),1500*(j+1))));if(i==10)ph.classList.add('off');if(i==12)ph.classList.remove('off')},
 lines:[()=>ed.n?'There.':'There. It’s fine as it is.','I post it.','A few minutes pass.','Then my phone lights up.','“You’re so pretty!”','“Love this picture.”','“Katie, you look amazing.”','I read the comments again.','I smile.','It’s a nice feeling, knowing that people like the way I look.','I put my phone down.','The room is quiet.','I look at the photo one more time.','I wonder if people like me, or if they like the version of me that I have learned to show them.']},
-{ch:4,title:'<span>Epilogue</span>Three Bodies,<br>One Girl',stage:ep,end:finale,
+{ch:4,title:'<span>Epilogue</span>Katie and her<br>Three Bodies',stage:ep,end:finale,
 hook(i){if(i==4)memOn('m1');if(i==5)memOn('m2');if(i==6)memOn('m3');if(i==8)$('#tri').classList.add('on');if(i==10){$('#tri').classList.add('one');['m1','m2','m3'].forEach(m=>memOn(m,0))}},
 lines:['It’s strange.','Today wasn’t particularly different from any other day. I had lunch with my friends. I got ready for a concert. I took some pictures. I posted one.','Nothing unusual happened.','And yet, I feel like I’ve been three different people.','There’s the person who was sitting at the cafeteria table, knowing she needed to eat but not wanting to.','There’s the girl standing in front of the mirror, finding things she wished she could change.','And there’s the girl in that picture on my phone. The one everyone seems to like.','I don’t know which one is really me.','<i>Maybe all of them are.</i>','I close my eyes.','I just want to rest.']}
 ];
